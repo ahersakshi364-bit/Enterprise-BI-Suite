@@ -174,7 +174,7 @@ Enterprise-BI-Suite/
 
 └── data/
 
-&#x20;   └── raw/
+    └── raw/
 
 ```
 
